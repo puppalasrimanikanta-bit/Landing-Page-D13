@@ -1,0 +1,274 @@
+.acad-hero {
+  background: var(--ink);
+  border-bottom: 3px solid var(--marigold);
+}
+
+.acad-hero__inner {
+  padding-top: 76px;
+  padding-bottom: 56px;
+}
+
+.acad-hero .section__eyebrow {
+  color: var(--marigold);
+}
+
+.acad-hero h1 {
+  color: var(--white);
+  font-size: clamp(2rem, 3.6vw, 2.9rem);
+  max-width: 20ch;
+  margin-bottom: 20px;
+}
+
+.acad-hero p {
+  color: rgba(255, 253, 248, 0.78);
+  font-size: 1.05rem;
+  line-height: 1.65;
+  max-width: 62ch;
+}
+
+/* ---------- Divisions ---------- */
+.divisions__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.division-card {
+  background: var(--white);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-md);
+  padding: 32px;
+  box-shadow: var(--shadow-card);
+}
+
+.division-card__grades {
+  display: inline-block;
+  font-size: 0.76rem;
+  letter-spacing: 0.1em;
+  color: var(--forest);
+  background: rgba(47, 82, 51, 0.09);
+  padding: 5px 11px;
+  border-radius: 100px;
+  margin-bottom: 16px;
+}
+
+.division-card h2 {
+  font-size: 1.4rem;
+  margin-bottom: 12px;
+}
+
+.division-card p {
+  color: var(--charcoal-soft);
+  line-height: 1.6;
+  font-size: 0.96rem;
+}
+
+/* ---------- Catalog / timetable ---------- */
+.catalog {
+  background: var(--parchment-deep);
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+
+.catalog h2 {
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+  margin-bottom: 10px;
+}
+
+.catalog__lede {
+  color: var(--charcoal-soft);
+  max-width: 60ch;
+  margin-bottom: 40px;
+}
+
+.catalog__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.dept-block {
+  background: var(--white);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+
+.dept-block__title {
+  font-size: 1.05rem;
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--rule);
+  background: var(--parchment);
+}
+
+.dept-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.dept-table th {
+  text-align: left;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--charcoal-soft);
+  padding: 10px 20px;
+  border-bottom: 1px solid var(--rule-strong);
+}
+
+.dept-table td {
+  padding: 12px 20px;
+  font-size: 0.92rem;
+  border-bottom: 1px dashed var(--rule);
+  vertical-align: middle;
+}
+
+.dept-table tr:last-child td {
+  border-bottom: none;
+}
+
+.dept-table td.mono {
+  color: var(--marigold-deep);
+  font-weight: 700;
+  font-size: 0.82rem;
+}
+
+.level-tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 100px;
+  background: rgba(31, 46, 61, 0.08);
+  color: var(--ink);
+}
+
+.level-tag--ap {
+  background: rgba(227, 167, 46, 0.18);
+  color: var(--marigold-deep);
+}
+
+.level-tag--honors {
+  background: rgba(47, 82, 51, 0.12);
+  color: var(--forest-deep);
+}
+
+/* ---------- Faculty ---------- */
+.faculty h2 {
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+  margin-bottom: 40px;
+}
+
+.faculty__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.faculty-card {
+  background: var(--white);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-md);
+  padding: 26px 22px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.faculty-card__avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--marigold);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.05rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.faculty-card h3 {
+  font-size: 1.05rem;
+}
+
+.faculty-card__role {
+  font-size: 0.86rem;
+  color: var(--forest);
+  font-weight: 600;
+}
+
+.faculty-card__credentials {
+  font-size: 0.72rem;
+  color: var(--charcoal-soft);
+  margin-bottom: 6px;
+}
+
+.faculty-card p {
+  font-size: 0.9rem;
+  color: var(--charcoal-soft);
+  line-height: 1.55;
+}
+
+/* ---------- CTA ---------- */
+.acad-cta {
+  background: var(--forest);
+}
+
+.acad-cta__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+.acad-cta h2 {
+  color: var(--white);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  margin-bottom: 8px;
+}
+
+.acad-cta p {
+  color: rgba(255, 253, 248, 0.78);
+  max-width: 44ch;
+}
+
+.acad-cta .btn--primary {
+  background: var(--marigold);
+  color: var(--ink);
+}
+
+.acad-cta .btn--primary:hover {
+  background: var(--white);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .divisions__grid {
+    grid-template-columns: 1fr;
+  }
+  .catalog__grid {
+    grid-template-columns: 1fr;
+  }
+  .faculty__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .faculty__grid {
+    grid-template-columns: 1fr;
+  }
+  .dept-table th:nth-child(4),
+  .dept-table td:nth-child(4) {
+    display: none;
+  }
+}

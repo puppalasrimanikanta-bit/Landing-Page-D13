@@ -1,0 +1,159 @@
+:root {
+  --ink: #1F2E3D;
+  --ink-soft: #2C3F52;
+  --parchment: #F7F2E7;
+  --parchment-deep: #EFE7D6;
+  --white: #FFFDF8;
+  --marigold: #E3A72E;
+  --marigold-deep: #C68A1B;
+  --forest: #2F5233;
+  --forest-deep: #23401F;
+  --charcoal: #2B2620;
+  --charcoal-soft: #58514A;
+  --rule: rgba(31, 46, 61, 0.14);
+  --rule-strong: rgba(31, 46, 61, 0.28);
+
+  --font-display: "Fraunces", "Georgia", serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+
+  --shadow-card: 0 1px 2px rgba(31,46,61,0.06),
+                 0 8px 24px rgba(31,46,61,0.08);
+}
+
+/* Reset */
+*,
+*::before,
+*::after{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  background:var(--parchment);
+  color:var(--charcoal);
+  font-family:var(--font-body);
+  -webkit-font-smoothing:antialiased;
+}
+
+h1,h2,h3,h4{
+  font-family:var(--font-display);
+  color:var(--ink);
+  line-height:1.2;
+  margin-bottom:10px;
+}
+
+p{
+  margin:0;
+}
+
+a{
+  text-decoration:none;
+  color:inherit;
+}
+
+ul{
+  list-style:none;
+}
+
+img{
+  display:block;
+  max-width:100%;
+}
+
+button{
+  font-family:inherit;
+  cursor:pointer;
+}
+
+::selection{
+  background:var(--marigold);
+  color:var(--ink);
+}
+
+/* Buttons */
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:12px 24px;
+  border:none;
+  border-radius:var(--radius-sm);
+  font-size:15px;
+  font-weight:600;
+  transition:.3s;
+}
+
+.btn--primary{
+  background:var(--ink);
+  color:var(--white);
+}
+
+.btn--primary:hover{
+  background:var(--forest);
+}
+
+.btn--ghost{
+  border:2px solid var(--ink);
+  background:transparent;
+  color:var(--ink);
+}
+
+.btn--ghost:hover{
+  background:var(--ink);
+  color:var(--white);
+}
+
+.btn--large{
+  padding:15px 30px;
+}
+
+/* Common Section */
+.section__inner{
+  max-width:1200px;
+  margin:auto;
+  padding:80px 30px;
+}
+
+.section__eyebrow{
+  display:block;
+  color:var(--forest);
+  font-family:var(--font-mono);
+  font-size:14px;
+  text-transform:uppercase;
+  letter-spacing:2px;
+  margin-bottom:12px;
+}
+
+.mono{
+  font-family:var(--font-mono);
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+  .section__inner{
+    padding:60px 20px;
+  }
+
+  h1{
+    font-size:32px;
+  }
+
+  h2{
+    font-size:26px;
+  }
+
+  p{
+    font-size:15px;
+  }
+}
